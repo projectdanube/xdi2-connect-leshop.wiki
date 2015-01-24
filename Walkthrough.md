@@ -17,24 +17,18 @@ A business requesting authority (RA) requests a link contract for reading an ema
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_1.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_1.png)
 
-The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their XDI Cloud. The XDI connection request also asks for the AA's XDI cloud number.
+The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their XDI Cloud. The XDI link contract will allow $get operations on an e-mail address.
 
 The user clicks the "XDI Connect" button.
 
 The XDI connection request embedded in the "XDI Connect" button:
 
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$is()/({$to})
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0$do/$do{}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<#return><$uri>&/&/"https://acmepizza.projectdanube.org/acmepizza-return"
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>&/&/"....."
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@0<$sig>/$is#/$sha$256$rsa$2048
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$is()/({$to})
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1/$do/({$to}/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1$do/$get)/$is$ref/{}
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<#return><$uri>&/&/"https://acmepizza.projectdanube.org/acmepizza-return"
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>/$is#/$sha$256$rsa$2048
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5[$msg]@1<$sig>&/&/"....."
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87[$msg]@0/$is()/({$to})
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87[$msg]@0/$do/({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87[$msg]@0$do/$do{}/[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter{$do}
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87[$msg]@0<#return><$uri>&/&/"https://acmepizza.projectdanube.org/acmepizza-return"
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87[$msg]@0<$sig>/$is#/$sha$256$rsa$2048
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87[$msg]@0<$sig>&/&/"....."
 
 Return URI of the RA:
 
@@ -42,7 +36,7 @@ Return URI of the RA:
 
 Address of the XDI link contract template:
 
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter{$do}
 
 Address of the XDI community link contract:
 
@@ -50,9 +44,9 @@ Address of the XDI community link contract:
 
 XDI link contract template:
 
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/$get)/$is$ref/{}
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}$if$and/$true){$from}/$is/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5
-	([+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}$if$and/$true){$msg}<$sig><$valid>&/&/true
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter{$do}/$get/{$to}<#email>
+	([+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter{$do}$if$and/$true){$from}/$is/[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87
+	([+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter{$do}$if$and/$true){$msg}<$sig><$valid>&/&/true
 
 ***
 
@@ -100,14 +94,13 @@ Note that this demo does not show certain advanced features of XDI, such as opti
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_6.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_6.png)
 
-A confirmation page is displayed. The confirmation page has a "Return to +acmepizza Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance. The user's XDI cloud number is also part of the XDI connection result.
+A confirmation page is displayed. The confirmation page has a "Return to +acmepizza Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance.
 
 The user clicks the "Return to +acmepizza Website" button.
 
 The XDI connection result embedded in the "Return to +acmepizza Website" button:
 
-	/$is$ref/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24)
-	[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login{$do}/#/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5)[+]!:uuid:0b0a38c7-1120-4194-ad4c-2f52acc0e1a5#login$do
+	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter{$do}/#/([=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24/[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87)[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter$do
 
 ***
 
@@ -115,13 +108,13 @@ The XDI connection result embedded in the "Return to +acmepizza Website" button:
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_7.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_7.png)
 
-The RA examines and validates the XDI connection result. It contains the user's XDI cloud number, which is used to establish a login session.
+The RA examines and validates the XDI connection result. It contains the address of the new XDI link contract, which the RA can use to retrieve the user's e-mail address.
 
 A confirmation page is displayed. This constitutes the end of the XDI Connect flow.
 
 ***
 
-**Step 8:** This is an "internal view" of the RA's website. It lists the most recent successful XDI Connect flows, and the users' cloud numbers.
+**Step 8:** This is an "internal view" of the RA's website. It lists the most recent successful XDI Connect flows, and the users' e-mail addresses.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_8.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_8.png)
 

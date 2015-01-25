@@ -124,10 +124,26 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_9.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_9.png)
 
+***
+
+**Step 10:** In the Cloud Manager, the user may also change their e-mail address.
+
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_10.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_10.png)
+
+***
+
+**Step 11:** The "internal view" of the RA's website always shows the users' current e-mail addresses. In this demo, no caching or notification service is implemented.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_11.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_11.png)
 
+***
+
+**Step 12:** In the Cloud Manager, the user may also delete the XDI link contract that has been instantiated.
+
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_12.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_12.png)
+
+***
+
+**Step 11:** The "internal view" of the RA's website displays an error if a user's e-mail address cannot be retrieved.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_13.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_13.png)

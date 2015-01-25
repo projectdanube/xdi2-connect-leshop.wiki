@@ -144,6 +144,6 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 
 ***
 
-**Step 11:** The "internal view" of the RA's website displays an error if a user's e-mail address cannot be retrieved.
+**Step 13:** The "internal view" of the RA's website displays an error if a user's e-mail address cannot be retrieved.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_13.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_13.png)

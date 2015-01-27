@@ -2,7 +2,7 @@ This is a description and walkthrough for the +acmepizza XDI2 demo.
 
 ## Scenario
 
-A business requesting authority (RA) requests a link contract for reading an email address from an individual authorizing authority (AA). This happens via a button on a webpage.
+A business requesting authority (RA) issues a "connection request" to request a link contract for reading an email address from an individual authorizing authority (AA). This happens via an "XDI Connect" button on a webpage.
 
 	RA: +acmepizza / [+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87
 	AA: =markus / [=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24

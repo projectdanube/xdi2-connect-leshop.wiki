@@ -34,7 +34,7 @@ Address of the XDI link contract template:
 
 	[+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87#newsletter{$do}
 
-Address of the XDI community link contract:
+Address of the AA's XDI community link contract:
 
 	({$to}/[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa)[+]!:uuid:ca51aeb9-e09e-4305-89d7-87a944a1e1fa#community$do
 

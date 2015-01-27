@@ -146,6 +146,6 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 
 ## Sequence Diagram
 
-[![](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)
+[![websequencediagrams.png](https://raw.github.com/projectdanube/xdi2-connect-acmepizza/master/resources/websequencediagrams.png)](https://raw.github.com/projectdanube/xdi2-connect-acmepizza/master/resources/websequencediagrams.png)
 
 Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmepizza/master/resources/websequencediagrams.txt)

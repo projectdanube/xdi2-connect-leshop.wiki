@@ -7,12 +7,6 @@ A business requesting authority (RA) requests a link contract for reading an ema
 	RA: +acmepizza / [+]!:uuid:843085a3-0136-4bbb-b0a6-2f0e8d091c87
 	AA: =markus / [=]!:uuid:91f28153-f600-ae24-91f2-8153f600ae24
 
-## Sequence Diagram
-
-[![](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)
-
-Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.txt)
-
 ## Walkthrough
 
 **Step 1:** The user (AA) views the RA's website in their browser.
@@ -149,3 +143,9 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 **Step 13:** The "internal view" of the RA's website displays an error if a user's e-mail address cannot be retrieved.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_13.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_13.png)
+
+## Sequence Diagram
+
+[![](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)
+
+Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmepizza/master/resources/websequencediagrams.txt)

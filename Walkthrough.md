@@ -13,7 +13,7 @@ A business requesting authority (RA) issues a "connection request" to request a 
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_1.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_1.png)
 
-The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in their XDI Cloud. The XDI link contract will allow $get operations on an e-mail address.
+The website has an "XDI Connect" button, which contains an XDI connection request. The purpose of the XDI connection request is to ask the AA to establish a new XDI link contract in the AA's XDI Cloud. The XDI link contract will allow $get operations on an e-mail address.
 
 The user clicks the "XDI Connect" button.
 

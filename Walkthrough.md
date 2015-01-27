@@ -11,6 +11,8 @@ A business requesting authority (RA) requests a link contract for reading an ema
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/websequencediagrams.png)
 
+Source: [websequencediagrams.txt](https://raw.github.com/projectdanube/xdi2-connect-acmenews/master/resources/websequencediagrams.txt)
+
 ## Walkthrough
 
 **Step 1:** The user (AA) views the RA's website in their browser.

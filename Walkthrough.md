@@ -90,7 +90,7 @@ Note that this demo does not show certain advanced features of XDI, such as opti
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_6.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_6.png)
 
-A confirmation page is displayed. The confirmation page has a "Return to +acmepizza Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA the address of the new link contract instance.
+A confirmation page is displayed. The confirmation page has a "Return to +acmepizza Website" button, which contains an XDI connection result. The purpose of the XDI connection result is to return to the RA's website the address of the new link contract instance.
 
 The user clicks the "Return to +acmepizza Website" button.
 

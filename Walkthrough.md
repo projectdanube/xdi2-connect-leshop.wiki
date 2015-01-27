@@ -80,7 +80,7 @@ The user types their password and clicks the "Continue" button. Additional authe
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_5.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_5.png)
 
-The details of the XDI connection request are presented to the user, who is asked to approve or reject it.
+The details of the XDI connection request are presented to the user, who is asked to approve or reject it. An arrow on the screen indicates that personal data will flow from the user (AA) to the RA's website.
 
 Note that this demo does not show certain advanced features of XDI, such as optional permissions or usage policies.
 

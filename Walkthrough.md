@@ -116,7 +116,7 @@ A confirmation page is displayed. This constitutes the end of the XDI Connect fl
 
 ***
 
-**Step 9:** After completing the XDI Connect flow, the AA may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) and view the XDI link contract that has been instantiated.
+**Step 9:** After completing the XDI Connect flow, the AA may log in to their [Cloud Manager](https://cloud-manager.xdi2.org/) ([source](https://github.com/projectdanube/xdi2-manager)) and view the XDI link contract that has been instantiated.
 
 [![](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_9.png)](http://projectdanube.github.io/xdi2-connect-acmepizza/shot_acmepizza_9.png)
 
